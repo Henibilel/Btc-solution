@@ -6,7 +6,7 @@ import requests
 
 # --- CONFIGURATION ---
 # The URL to the raw 'targets.txt' file in YOUR GitHub repository
-TARGETS_FILE_URL = "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/main/targets.txt"
+TARGETS_FILE_URL = "https://raw.githubusercontent.com/Henibilel/Btc-solution/refs/heads/main/targets.txt"
 # How often to check for an updated target list (in seconds)
 LIST_UPDATE_INTERVAL = 3600 # 1 hour
 
@@ -139,4 +139,5 @@ def ghost_search():
         print(f"\n[Info] Shutting down. Checked {keys_checked:,} keys in {elapsed:.2f} seconds.")
 
 if __name__ == '__main__':
+
     ghost_search()
